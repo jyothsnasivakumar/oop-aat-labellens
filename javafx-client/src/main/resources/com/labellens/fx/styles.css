@@ -1,0 +1,117 @@
+/* LabelLens JavaFX theme: warm off-white background, white cards, green accent. */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #fbf9f5;
+    -accent: #1f7a4d;
+    -accent-dark: #17603c;
+    -text: #1c1917;
+    -muted: #78716c;
+    -border: #e7e5e4;
+}
+
+.label { -fx-text-fill: -text; }
+
+/* ---------- sidebar ---------- */
+.sidebar {
+    -fx-background-color: #1c2b23;
+    -fx-padding: 22 14 18 14;
+    -fx-pref-width: 210;
+}
+.logo { -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; }
+.tagline { -fx-text-fill: #9fb8aa; -fx-font-size: 11px; }
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d6e2db;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+.nav-button:hover { -fx-background-color: #2a3d32; }
+.nav-button:selected { -fx-background-color: -accent; -fx-text-fill: white; -fx-font-weight: bold; }
+.nav-link { -fx-background-color: transparent; -fx-text-fill: #9fb8aa; -fx-cursor: hand; -fx-padding: 6 12; }
+.nav-link:hover { -fx-text-fill: white; }
+
+/* ---------- top bar ---------- */
+.top-bar {
+    -fx-background-color: white;
+    -fx-padding: 10 20;
+    -fx-border-color: transparent transparent -border transparent;
+}
+.view-title { -fx-font-size: 18px; -fx-font-weight: bold; }
+.ghost-button { -fx-background-color: transparent; -fx-text-fill: -accent; -fx-cursor: hand; -fx-font-weight: bold; }
+
+/* ---------- buttons ---------- */
+.button { -fx-background-radius: 8; -fx-cursor: hand; -fx-padding: 7 14; }
+.primary-button { -fx-background-color: -accent; -fx-text-fill: white; -fx-font-weight: bold; }
+.primary-button:hover { -fx-background-color: -accent-dark; }
+.danger-button { -fx-background-color: #fff1f2; -fx-text-fill: #be123c; -fx-border-color: #fecdd3; -fx-border-radius: 8; }
+.fav-off { -fx-background-color: white; -fx-border-color: -border; -fx-border-radius: 8; -fx-background-radius: 8; -fx-cursor: hand; -fx-padding: 6 12; }
+.fav-on { -fx-background-color: #fef3c7; -fx-text-fill: #92400e; -fx-border-color: #fcd34d; -fx-border-radius: 8; -fx-background-radius: 8; -fx-cursor: hand; -fx-padding: 6 12; }
+.filter-toggle { -fx-background-color: white; -fx-border-color: -border; -fx-border-radius: 16; -fx-background-radius: 16; -fx-padding: 5 12; -fx-cursor: hand; }
+.filter-toggle:selected { -fx-background-color: -accent; -fx-text-fill: white; -fx-border-color: -accent; }
+
+.text-field, .text-area, .combo-box, .spinner { -fx-background-radius: 8; -fx-border-radius: 8; }
+
+/* ---------- cards & text ---------- */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: -border;
+    -fx-border-radius: 12;
+    -fx-padding: 16;
+}
+.product-card { -fx-cursor: hand; -fx-padding: 12 16; }
+.product-card:hover { -fx-border-color: -accent; }
+.card-title { -fx-font-size: 14px; -fx-font-weight: bold; }
+.section-title { -fx-font-size: 15px; -fx-font-weight: bold; }
+.subheading { -fx-font-weight: bold; -fx-padding: 6 0 0 0; }
+.product-name { -fx-font-size: 22px; -fx-font-weight: bold; }
+.brand { -fx-font-size: 14px; -fx-text-fill: -muted; }
+.muted { -fx-text-fill: -muted; }
+.small { -fx-text-fill: -muted; -fx-font-size: 11px; }
+.strong { -fx-font-weight: bold; }
+.error-text { -fx-text-fill: #be123c; }
+.pos { -fx-text-fill: #15803d; -fx-font-weight: bold; }
+.neg { -fx-text-fill: #be123c; -fx-font-weight: bold; }
+.stars { -fx-text-fill: #d97706; -fx-font-size: 14px; }
+.grade-label { -fx-font-weight: bold; -fx-font-size: 14px; }
+
+.image-frame { -fx-background-color: #f5f5f4; -fx-background-radius: 10; }
+
+/* ---------- score ---------- */
+.score-value { -fx-text-fill: white; -fx-font-weight: bold; }
+.score-circle.grade-A { -fx-fill: #15803d; }
+.score-circle.grade-B { -fx-fill: #65a30d; }
+.score-circle.grade-C { -fx-fill: #ca8a04; }
+.score-circle.grade-D { -fx-fill: #ea580c; }
+.score-circle.grade-E { -fx-fill: #dc2626; }
+.score-circle.grade-none { -fx-fill: #a8a29e; }
+.bar-A .bar { -fx-background-color: #15803d; }
+.bar-B .bar { -fx-background-color: #65a30d; }
+.bar-C .bar { -fx-background-color: #ca8a04; }
+.bar-D .bar { -fx-background-color: #ea580c; }
+.bar-E .bar { -fx-background-color: #dc2626; }
+
+/* ---------- chips & banners ---------- */
+.chip { -fx-background-radius: 12; -fx-padding: 3 10; -fx-font-size: 12px; }
+.chip-neutral { -fx-background-color: #f5f5f4; -fx-text-fill: #44403c; }
+.chip-green { -fx-background-color: #dcfce7; -fx-text-fill: #166534; }
+.chip-yellow { -fx-background-color: #fef9c3; -fx-text-fill: #854d0e; }
+.chip-amber { -fx-background-color: #ffedd5; -fx-text-fill: #9a3412; }
+.chip-red { -fx-background-color: #ffe4e6; -fx-text-fill: #9f1239; }
+
+.banner { -fx-background-radius: 10; -fx-border-radius: 10; -fx-padding: 12 14; }
+.banner-title { -fx-font-weight: bold; }
+.banner-red { -fx-background-color: #fff1f2; -fx-border-color: #fda4af; }
+.banner-amber { -fx-background-color: #fffbeb; -fx-border-color: #fcd34d; }
+.banner-green { -fx-background-color: #f0fdf4; -fx-border-color: #86efac; }
+.banner-neutral { -fx-background-color: #f5f5f4; -fx-border-color: -border; }
+
+/* ---------- tabs & scroll ---------- */
+.tab-pane .tab-header-area .tab-header-background { -fx-background-color: transparent; }
+.tab-pane .tab { -fx-background-color: transparent; -fx-padding: 6 12; }
+.tab-pane .tab:selected { -fx-background-color: white; -fx-background-radius: 8 8 0 0; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: -accent; -fx-font-weight: bold; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; -fx-background: #fbf9f5; }
